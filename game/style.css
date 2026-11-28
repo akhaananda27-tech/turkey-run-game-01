@@ -1,0 +1,29 @@
+/* Turkey Run — page chrome. The game itself draws everything on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2b1a12; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+#stage { width: min(960px, 100vw); padding: 8px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+  background: #f6c453;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#game:focus-visible { outline: 3px solid #ffd23c; outline-offset: 3px; }
+#hint {
+  margin: 10px 4px 0;
+  text-align: center;
+  color: #f3d9a4;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
